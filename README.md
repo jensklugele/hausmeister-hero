@@ -16,7 +16,7 @@ Ein Pixel-Jump'n'Run aus dem echten Hausmeister-Alltag · läuft direkt im Brows
 
 Wer jeden Tag Treppenhäuser, Keller und Hinterhöfe in Ordnung hält, erlebt genug für ein eigenes
 Spiel. Genau daraus ist Hausmeister Hero entstanden: ein liebevoll gezeichnetes Hüpf- und Kampfspiel
-im Stil der klassischen 16-Bit-Zeit, gebaut von einem Leipziger Hausmeisterbetrieb mit KI-Unterstützung.
+im Stil der klassischen 16-Bit-Zeit, entwickelt von einem Leipziger Hausmeisterbetrieb mit KI-Unterstützung.
 
 **Welt 1 – Das Haus:** fünf Level vom Treppenhaus im Altbau über Keller, Hinterhof und die Dächer
 bis hinunter in den Heizungskeller, wo der Endboss wartet. Feierabend nicht in Sicht.
@@ -69,7 +69,7 @@ Vier Figuren aus dem echten Team, jede mit eigener Stärke:
 
 ## Mitmachen
 
-Welt 2 ist noch nicht gebaut. Ideen für neue Level, Gegner und Werkzeuge sind herzlich willkommen,
+Welt 2 ist in Entwicklung. Ideen für neue Level, Gegner und Werkzeuge sind herzlich willkommen,
 als **Issue** oder direkt als **Pull Request**. Das ganze Spiel steckt in `index.html` und lässt sich
 mit jedem Texteditor ansehen.
 
