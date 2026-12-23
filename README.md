@@ -1,16 +1,20 @@
 <div align="center">
 
-<img src="bilder/titel.png" alt="Hausmeister Hero – Titelbild" width="100%">
+<img src="bilder/banner.svg" alt="Hausmeister Hero. Ratten, Sprayer, Tauben und ein Wasserschlauch mit schlechter Laune. Das Haus braucht dich." width="100%">
 
 # Hausmeister Hero
 
 **Ratten, Sprayer, Tauben und ein Wasserschlauch mit schlechter Laune. Das Haus braucht dich.**
 
-Ein Pixel-Jump'n'Run aus dem echten Hausmeister-Alltag · läuft direkt im Browser · ohne Installation
+Ein Pixel-Jump'n'Run aus dem echten Hausmeister-Alltag.<br><sub>Läuft direkt im Browser · ohne Installation · Open Source (Apache-2.0)</sub>
 
 </div>
 
+<p align="center"><a href="https://github.com/jensklugele/jensklugele">Startseite</a> · <a href="https://github.com/jensklugele/kontor-frei">Kontor</a> · <a href="https://github.com/jensklugele/postkontor">Postkontor</a> · <a href="https://github.com/jensklugele/uebergabe-app">Übergabekontor</a> · <b>Hausmeister Hero</b></p>
+
 ---
+
+<img src="bilder/titel.png" alt="Hausmeister Hero, Titelbild" width="100%">
 
 ## Worum es geht
 
@@ -20,6 +24,8 @@ im Stil der klassischen 16-Bit-Zeit, entwickelt von einem Leipziger Hausmeisterb
 
 **Welt 1 – Das Haus:** fünf Level vom Treppenhaus im Altbau über Keller, Hinterhof und die Dächer
 bis hinunter in den Heizungskeller, wo der Endboss wartet. Feierabend nicht in Sicht.
+
+<img src="bilder/dos-hero.svg" alt="Grüner DOS-Bildschirm: Hausmeister Hero startet, Schlosserhammer geladen, Feierabend nicht gefunden" width="100%">
 
 ## Wer hat Dienst?
 
@@ -77,4 +83,13 @@ mit jedem Texteditor ansehen.
 
 Apache-2.0, siehe [LICENSE](LICENSE). Idee und Figuren: Jens Kutzscher, Leipzig.
 
-<p align="center"><sub>JK Soft · Jens Kutzscher · Leipzig</sub></p>
+## Das Kontor-Universum
+
+| | |
+|---|---|
+| [**Startseite**](https://github.com/jensklugele/jensklugele) | Wer dahintersteckt, und wie alles zusammenhängt |
+| [**Kontor**](https://github.com/jensklugele/kontor-frei) | Rechnungen schreiben, auch per Sprache |
+| [**Postkontor**](https://github.com/jensklugele/postkontor) | E-Mail mit einer KI im eigenen Rechner |
+| [**Übergabekontor**](https://github.com/jensklugele/uebergabe-app) | Wohnungen und Zimmer übergeben, mit Fotos und Unterschrift |
+
+<p align="center"><sub>JK Soft · Jens Kutzscher · Leipzig<br>Ideen aus dem Handwerk, Code aus der KI, Daten in der eigenen Hand.</sub></p>
