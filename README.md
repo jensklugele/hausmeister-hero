@@ -10,6 +10,8 @@ Ein Pixel-Jump'n'Run aus dem echten Hausmeister-Alltag.<br><sub>Läuft direkt im
 
 </div>
 
+<p align="center"><b>Deutsch</b> · <a href="README.en.md">English</a></p>
+
 <p align="center"><a href="https://github.com/jensklugele/jensklugele">Startseite</a> · <a href="https://github.com/jensklugele/kontor-frei">Kontor</a> · <a href="https://github.com/jensklugele/postkontor">Postkontor</a> · <a href="https://github.com/jensklugele/uebergabe-app">Übergabekontor</a> · <b>Hausmeister Hero</b></p>
 
 ---
