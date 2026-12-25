@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bilder/banner.svg" alt="Hausmeister Hero. Ratten, Sprayer, Tauben und ein Wasserschlauch mit schlechter Laune. Das Haus braucht dich." width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner.svg"><img src="bilder/banner.svg" alt="Hausmeister Hero. Ratten, Sprayer, Tauben und ein Wasserschlauch mit schlechter Laune. Das Haus braucht dich." width="100%"></picture>
 
 # Hausmeister Hero
 
@@ -16,7 +16,7 @@ Ein Pixel-Jump'n'Run aus dem echten Hausmeister-Alltag.<br><sub>Läuft direkt im
 
 ---
 
-<img src="bilder/tanz.svg" alt="Die ganze Truppe tanzt auf der Pixel-Bühne: Hausmeister, Pflegekräfte, Rattenkönig Rumpel, Dr. Spritz, Schneemann, Keim-Königin und Klo-König. Unten zieht eine Rattenpolonaise mit Partyhüten durch." width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/tanz.svg"><img src="bilder/tanz.svg" alt="Die ganze Truppe tanzt auf der Pixel-Bühne: Hausmeister, Pflegekräfte, Rattenkönig Rumpel, Dr. Spritz, Schneemann, Keim-Königin und Klo-König. Unten zieht eine Rattenpolonaise mit Partyhüten durch." width="100%"></picture>
 
 <p align="center"><sub>Probenbild vom Betriebsfest. Der Klo-König musste zwischendurch mal kurz weg.</sub></p>
 
@@ -40,7 +40,7 @@ du anfängst. Unter der Stadt treffen sie sich wieder. Dort riecht es übrigens 
 
 Macht 25 Level. Dazu kommen zwei geheime Einsätze, über die wir lieber nicht reden. Einer davon gluckert.
 
-<img src="bilder/dos-hero.svg" alt="Grüner DOS-Bildschirm: Hausmeister Hero startet, Schlosserhammer geladen, Feierabend nicht gefunden" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-hero.svg"><img src="bilder/dos-hero.svg" alt="Grüner DOS-Bildschirm: Hausmeister Hero startet, Schlosserhammer geladen, Feierabend nicht gefunden" width="100%"></picture>
 
 ## Wer hat Dienst?
 

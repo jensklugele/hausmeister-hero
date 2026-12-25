@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bilder/banner-en.svg" alt="Hausmeister Hero. The house needs you." width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner-en.svg"><img src="bilder/banner-en.svg" alt="Hausmeister Hero. The house needs you." width="100%"></picture>
 
 # Hausmeister Hero
 
@@ -16,7 +16,7 @@ A pixel jump'n'run from the real life of a German caretaker.<br><sub>Runs right 
 
 ---
 
-<img src="bilder/tanz-en.svg" alt="The whole cast dances on a pixel stage: caretakers, nurses, Rumpel the rat king, Dr. Spritz, the snowman, the Germ Queen and the Toilet King. A conga line of rats in party hats passes below." width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/tanz-en.svg"><img src="bilder/tanz-en.svg" alt="The whole cast dances on a pixel stage: caretakers, nurses, Rumpel the rat king, Dr. Spritz, the snowman, the Germ Queen and the Toilet King. A conga line of rats in party hats passes below." width="100%"></picture>
 
 <p align="center"><sub>Rehearsal for the staff party. The Toilet King had to pop out for a moment.</sub></p>
 
@@ -38,7 +38,7 @@ That makes 25 levels. There are also two secret jobs we would rather not talk ab
 
 The game itself is in German, but running, jumping and hitting things with a hammer needs no translation.
 
-<img src="bilder/dos-hero-en.svg" alt="Green DOS screen: Hausmeister Hero is starting, sledgehammer loaded, end of shift not found" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-hero-en.svg"><img src="bilder/dos-hero-en.svg" alt="Green DOS screen: Hausmeister Hero is starting, sledgehammer loaded, end of shift not found" width="100%"></picture>
 
 ## Who is on duty?
 
