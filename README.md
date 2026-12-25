@@ -24,8 +24,16 @@ Wer jeden Tag Treppenhäuser, Keller und Hinterhöfe in Ordnung hält, erlebt ge
 Spiel. Genau daraus ist Hausmeister Hero entstanden: ein liebevoll gezeichnetes Hüpf- und Kampfspiel
 im Stil der klassischen 16-Bit-Zeit, entwickelt von einem Leipziger Hausmeisterbetrieb mit KI-Unterstützung.
 
-**Welt 1 – Das Haus:** fünf Level vom Treppenhaus im Altbau über Keller, Hinterhof und die Dächer
-bis hinunter in den Heizungskeller, wo der Endboss wartet. Feierabend nicht in Sicht.
+**Die Geschichte:** Rattenkönig Rumpel hat den Generalschlüssel der Stadt geklaut. Ohne den geht keine Tür
+mehr auf, keine Heizung an und erst recht niemand in den Feierabend. Also Hammer raus und hinterher, durch vier
+Welten mit 20 Leveln, dazu zwei Geheimlevel für alle, die gründlich suchen.
+
+| Welt | Was dich erwartet | Am Ende wartet |
+|---|---|---|
+| **1. Das Haus** | Treppenhaus, Keller, Hinterhof, Dächer, Heizungskeller | der Wasserschlauch |
+| **2. Das Pflegeheim** | Nachtschicht, Speisesaal mit Laufband, Wäschekeller, Therapiebad | Dr. Spritz |
+| **3. Winter in der Stadt** | Baustelle, Glatteis im Park, Weihnachtsmarkt, Schneesturm auf dem Dach | der Riesen-Schneemann |
+| **4. Die Unterwelt** | Hochwasser im Kanal, Stromausfall, Lavakeller, ein einstürzendes Haus | Rumpel und zwei verhexte Hunde |
 
 <img src="bilder/dos-hero.svg" alt="Grüner DOS-Bildschirm: Hausmeister Hero startet, Schlosserhammer geladen, Feierabend nicht gefunden" width="100%">
 
@@ -46,15 +54,27 @@ Vier Figuren aus dem echten Team, jede mit eigener Stärke:
 
 <table>
 <tr>
-<td width="50%"><img src="bilder/weltkarte.png" alt="Weltkarte mit fünf Leveln"><br><sub>Weltkarte: fünf Level, Ausrüstung und Spielstand</sub></td>
+<td width="50%"><img src="bilder/weltkarte.png" alt="Karte der Winterwelt mit fünf Leveln und Ausrüstung"><br><sub>Karte: vier Welten, Ausrüstung und Spielstand</sub></td>
 <td width="50%"><img src="bilder/im-spiel.png" alt="Szene im Treppenhaus"><br><sub>Im Treppenhaus: Ratten erledigen, Münzen sammeln, Werkzeug finden</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="bilder/markt.png" alt="Schneemann auf dem nächtlichen Weihnachtsmarkt"><br><sub>Weihnachtsmarkt: Über den Buden liegt mehr als davor</sub></td>
+<td width="50%"><img src="bilder/lava.png" alt="Lavakeller mit Heizkesseln"><br><sub>Lavakeller: Eis macht eine Kruste. Sie hält nur kurz</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="bilder/rumpel.png" alt="Kampf gegen Rattenkönig Rumpel im Thronsaal" width="100%"><br><sub>Rumpels Thronsaal: Beim Sturmangriff rennt er gegen die Wand. Dann bist du dran</sub></td>
 </tr>
 </table>
 
 ## Was drinsteckt
 
 - Werkzeuge als Waffen: Schlosserhammer, Tritt und mehr, mit Nah- und Fernkampf
-- Stampfen mit Schockwelle, Türen, versteckte Münzen, Rattenfallen
+- Neun Werkzeuge mit Eigenschaften und Seltenheit, vom Schlosserhammer bis zum Laubbläser, der sogar Schneebälle wegpustet
+- Acht Endgegner in je drei Phasen, jeder Angriff wird angekündigt
+- Fahrende Plattformen, bröckelnde Böden, Laufbänder, Dampf, Lava, steigendes Wasser und eine Verfolgungsjagd
+- Stampfen mit Schockwelle, Geheimkammern, Schlüssel und 54 versteckte Sammelstücke
+- Geschichte mit Anfang, Ende und einem Telefon, das im falschen Moment klingelt
+- Musik und Klänge direkt aus dem Browser, Schwierigkeit normal oder gemütlich
 - Spielstand wird im Browser gespeichert
 - Tastenbelegung frei änderbar, Steuerung auch per Touch auf Tablet und Handy
 - Eigene Pixelgrafik und Klänge, alles in einer einzigen HTML-Datei, keine Bibliotheken
@@ -77,7 +97,7 @@ Vier Figuren aus dem echten Team, jede mit eigener Stärke:
 
 ## Mitmachen
 
-Welt 2 ist in Entwicklung. Ideen für neue Level, Gegner und Werkzeuge sind herzlich willkommen,
+Das Spiel lässt sich jetzt vom ersten Level bis zum Abspann durchspielen. Ideen für neue Level, Gegner und Werkzeuge sind herzlich willkommen,
 als **Issue** oder direkt als **Pull Request**. Das ganze Spiel steckt in `index.html` und lässt sich
 mit jedem Texteditor ansehen.
 
